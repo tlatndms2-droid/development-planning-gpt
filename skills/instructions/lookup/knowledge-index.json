@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "name": "01_Core_Process.md",
+      "path": "references/01_Core_Process.md"
+    },
+    {
+      "name": "02_Conversation_Engine.md",
+      "path": "references/02_Conversation_Engine.md"
+    },
+    {
+      "name": "03_Validation_Rules.md",
+      "path": "references/03_Validation_Rules.md"
+    },
+    {
+      "name": "04_Final_Planning_Document.md",
+      "path": "references/04_Final_Planning_Document.md"
+    },
+    {
+      "name": "05_Planning_State.md",
+      "path": "references/05_Planning_State.md"
+    },
+    {
+      "name": "Blender_Addon.md",
+      "path": "references/Blender_Addon.md"
+    },
+    {
+      "name": "Obsidian_Plugin.md",
+      "path": "references/Obsidian_Plugin.md"
+    },
+    {
+      "name": "Unreal_Engine_Template.md",
+      "path": "references/Unreal_Engine_Template.md"
+    },
+    {
+      "name": "n8n_Template.md",
+      "path": "references/n8n_Template.md"
+    },
+    {
+      "name": "07_Planning_Pack_Visualization.md",
+      "path": "references/07_Planning_Pack_Visualization.md"
+    }
+  ]
+}
+

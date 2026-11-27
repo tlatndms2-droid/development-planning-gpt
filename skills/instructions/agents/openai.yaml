@@ -1,0 +1,4 @@
+interface:
+  display_name: 개발 기획 전문 GPT
+  short_description: 사용자의 아이디어를 짧은 대화로 구체화하고, 결정사항을 축적·검증하여 Codex가 개발을 시작할 수 있는 최종
+    개발

@@ -1,0 +1,29 @@
+{
+  "author": {
+    "name": "심수은"
+  },
+  "description": "사용자의 아이디어를 짧은 대화로 구체화하고, 결정사항을 축적·검증하여 Codex가 개발을 시작할 수 있는 최종 개발 기획서를 만든다.",
+  "name": "gpt-83805615f7bf8c8250873930509219a2",
+  "version": "0.2.7",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/gpt-icon.png",
+        "defaultPrompt": [
+          "지침요청"
+        ],
+        "developerName": "심수은",
+        "displayName": "개발 기획 전문 GPT",
+        "logo": "./assets/gpt-icon.png",
+        "longDescription": "사용자의 아이디어를 짧은 대화로 구체화하고, 결정사항을 축적·검증하여 Codex가 개발을 시작할 수 있는 최종 개발 기획서를 만든다.",
+        "shortDescription": "사용자의 아이디어를 짧은 대화로 구체화하고, 결정사항을 축적·검증하여 Codex가 개발을 시작할 수 있는 최종 개발 기획서를 만든다."
+      }
+    }
+  }
+}
+
